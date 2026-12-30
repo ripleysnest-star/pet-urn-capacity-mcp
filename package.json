@@ -1,0 +1,28 @@
+{
+  "name": "@ripleysnest/pet-urn-capacity",
+  "version": "1.0.0",
+  "description": "Zero-dependency pet cremation urn capacity calculator (1 cu in/lb + 10% + 3 cu in safety margin, flame & aquamation) with stdio MCP server.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "pet-urn-capacity-mcp": "./bin/mcp-server.js"
+  },
+  "homepage": "https://whitedoeurns.com/pages/pet-urn-size-guide",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ripleysnest-star/pet-urn-capacity-mcp.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wd",
+    "pet-urn-capacity-mcp"
+  ]
+}
